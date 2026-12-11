@@ -1,0 +1,17 @@
+# 部署时生成 / 含明文凭据的文件，禁止提交
+secrets.txt
+wrangler.jsonc
+.wrangler/
+.dev.vars
+node_modules/
+dist/
+
+# 压缩包与日志
+*.7z
+*.zip
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini

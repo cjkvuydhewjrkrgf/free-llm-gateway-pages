@@ -1,0 +1,2 @@
+// Pages 部署产物（由部署前步骤自动生成，勿手工编辑）
+// 结构：index.html / assets/* 走静态资源；其余请求交给 functions 里的网关 Worker。
